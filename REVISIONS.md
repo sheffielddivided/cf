@@ -35,3 +35,15 @@
 - MEX fdi/net 2026-Q2: 2.4 → 8.4
 - MEX portfolio/net 2026-Q2: 1.6 → 1.1
 
+## 2026-12-21
+
+- TUR capital_account/net 2025-Q1: 0.0 → -0.6
+- TUR errors_omissions/net 2025-Q1: -0.1 → 0.8
+- TUR errors_omissions/net 2026-Q2: -0.6 → -2.3
+- TUR fa_ex_reserves/net 2026-Q2: 21.3 → 23.9
+- TUR fa_total/net 2026-Q2: 11.6 → 14.2
+- TUR fdi/liabilities 2026-Q2: 1.6 → 2.2
+- TUR fdi/net 2026-Q2: -0.9 → -0.3
+- TUR other_inv/assets 2026-Q2: 1.5 → 3.8
+- TUR other_inv/net 2026-Q2: 19.9 → 22.1
+
