@@ -64,7 +64,8 @@ USA,2025-Q2,capital_account,net,-1.879,-1.879e+09,reported,USA.NETCD_T.KAB.USD.Q
 USA,2025-Q3,capital_account,net,-1.197,-1.197e+09,reported,USA.NETCD_T.KAB.USD.Q
 USA,2025-Q4,capital_account,net,-2.808,-2.808e+09,reported,USA.NETCD_T.KAB.USD.Q
 USA,2026-Q1,capital_account,net,1.503,1.503e+09,reported,USA.NETCD_T.KAB.USD.Q
-USA,2026-Q2,capital_account,net,1.249,1.249e+09,reported,USA.NETCD_T.KAB.USD.Q
+USA,2026-Q2,capital_account,net,1.251,1.251e+09,reported,USA.NETCD_T.KAB.USD.Q
+USA,2026-Q3,capital_account,net,-0.699,-6.99e+08,reported,USA.NETCD_T.KAB.USD.Q
 USA,2010-Q1,current_account,net,-82.995,-8.2995e+10,reported,USA.NETCD_T.CAB.USD.Q
 USA,2010-Q2,current_account,net,-108.809,-1.08809e+11,reported,USA.NETCD_T.CAB.USD.Q
 USA,2010-Q3,current_account,net,-127.726,-1.27726e+11,reported,USA.NETCD_T.CAB.USD.Q
@@ -130,7 +131,8 @@ USA,2025-Q2,current_account,net,-264.136,-2.64136e+11,reported,USA.NETCD_T.CAB.U
 USA,2025-Q3,current_account,net,-289.894,-2.89894e+11,reported,USA.NETCD_T.CAB.USD.Q
 USA,2025-Q4,current_account,net,-214.611,-2.14611e+11,reported,USA.NETCD_T.CAB.USD.Q
 USA,2026-Q1,current_account,net,-180.38,-1.8038e+11,reported,USA.NETCD_T.CAB.USD.Q
-USA,2026-Q2,current_account,net,-260.474,-2.60474e+11,reported,USA.NETCD_T.CAB.USD.Q
+USA,2026-Q2,current_account,net,-274.764,-2.74764e+11,reported,USA.NETCD_T.CAB.USD.Q
+USA,2026-Q3,current_account,net,-394.32,-3.9432e+11,reported,USA.NETCD_T.CAB.USD.Q
 USA,2010-Q1,derivatives,net,16.152,-1.6152e+10,reported,USA.NNAFANIL_T.F_F7.USD.Q
 USA,2010-Q2,derivatives,net,9.98,-9.98e+09,reported,USA.NNAFANIL_T.F_F7.USD.Q
 USA,2010-Q3,derivatives,net,-11.893,1.1893e+10,reported,USA.NNAFANIL_T.F_F7.USD.Q
@@ -196,7 +198,8 @@ USA,2025-Q2,derivatives,net,-29.869,2.9869e+10,reported,USA.NNAFANIL_T.F_F7.USD.
 USA,2025-Q3,derivatives,net,55.974,-5.5974e+10,reported,USA.NNAFANIL_T.F_F7.USD.Q
 USA,2025-Q4,derivatives,net,8.877,-8.877e+09,reported,USA.NNAFANIL_T.F_F7.USD.Q
 USA,2026-Q1,derivatives,net,-54.305,5.4305e+10,reported,USA.NNAFANIL_T.F_F7.USD.Q
-USA,2026-Q2,derivatives,net,54.139,-5.4139e+10,reported,USA.NNAFANIL_T.F_F7.USD.Q
+USA,2026-Q2,derivatives,net,75.499,-7.5499e+10,reported,USA.NNAFANIL_T.F_F7.USD.Q
+USA,2026-Q3,derivatives,net,-36.599,3.6599e+10,reported,USA.NNAFANIL_T.F_F7.USD.Q
 USA,2010-Q1,errors_omissions,net,12.374,1.2374e+10,reported,USA.NETCD_T.EO.USD.Q
 USA,2010-Q2,errors_omissions,net,83.586,8.3586e+10,reported,USA.NETCD_T.EO.USD.Q
 USA,2010-Q3,errors_omissions,net,-102.71,-1.0271e+11,reported,USA.NETCD_T.EO.USD.Q
@@ -262,7 +265,8 @@ USA,2025-Q2,errors_omissions,net,-169.943,-1.69943e+11,reported,USA.NETCD_T.EO.U
 USA,2025-Q3,errors_omissions,net,-65.849,-6.5849e+10,reported,USA.NETCD_T.EO.USD.Q
 USA,2025-Q4,errors_omissions,net,-59.292,-5.9292e+10,reported,USA.NETCD_T.EO.USD.Q
 USA,2026-Q1,errors_omissions,net,-77.309,-7.7309e+10,reported,USA.NETCD_T.EO.USD.Q
-USA,2026-Q2,errors_omissions,net,-112.549,-1.12549e+11,reported,USA.NETCD_T.EO.USD.Q
+USA,2026-Q2,errors_omissions,net,-87.56,-8.756e+10,reported,USA.NETCD_T.EO.USD.Q
+USA,2026-Q3,errors_omissions,net,-63.547,-6.3547e+10,reported,USA.NETCD_T.EO.USD.Q
 USA,2010-Q1,fa_ex_reserves,net,74.562,-7.4562e+10,reported,USA.NNAFANIL_T.FABXRRI.USD.Q
 USA,2010-Q2,fa_ex_reserves,net,26.464,-2.6464e+10,reported,USA.NNAFANIL_T.FABXRRI.USD.Q
 USA,2010-Q3,fa_ex_reserves,net,232.703,-2.32703e+11,reported,USA.NNAFANIL_T.FABXRRI.USD.Q
@@ -328,7 +332,8 @@ USA,2025-Q2,fa_ex_reserves,net,436.879,-4.36879e+11,reported,USA.NNAFANIL_T.FABX
 USA,2025-Q3,fa_ex_reserves,net,358.446,-3.58446e+11,reported,USA.NNAFANIL_T.FABXRRI.USD.Q
 USA,2025-Q4,fa_ex_reserves,net,280.631,-2.80631e+11,reported,USA.NNAFANIL_T.FABXRRI.USD.Q
 USA,2026-Q1,fa_ex_reserves,net,256.785,-2.56785e+11,reported,USA.NNAFANIL_T.FABXRRI.USD.Q
-USA,2026-Q2,fa_ex_reserves,net,375.003,-3.75003e+11,reported,USA.NNAFANIL_T.FABXRRI.USD.Q
+USA,2026-Q2,fa_ex_reserves,net,364.302,-3.64302e+11,reported,USA.NNAFANIL_T.FABXRRI.USD.Q
+USA,2026-Q3,fa_ex_reserves,net,460.058,-4.60058e+11,reported,USA.NNAFANIL_T.FABXRRI.USD.Q
 USA,2010-Q1,fa_total,net,73.789,-7.3789e+10,reported,USA.NNAFANIL_T.FAB.USD.Q
 USA,2010-Q2,fa_total,net,26.299,-2.6299e+10,reported,USA.NNAFANIL_T.FAB.USD.Q
 USA,2010-Q3,fa_total,net,231.607,-2.31607e+11,reported,USA.NNAFANIL_T.FAB.USD.Q
@@ -394,7 +399,8 @@ USA,2025-Q2,fa_total,net,435.958,-4.35958e+11,reported,USA.NNAFANIL_T.FAB.USD.Q
 USA,2025-Q3,fa_total,net,356.94,-3.5694e+11,reported,USA.NNAFANIL_T.FAB.USD.Q
 USA,2025-Q4,fa_total,net,276.711,-2.76711e+11,reported,USA.NNAFANIL_T.FAB.USD.Q
 USA,2026-Q1,fa_total,net,256.186,-2.56186e+11,reported,USA.NNAFANIL_T.FAB.USD.Q
-USA,2026-Q2,fa_total,net,371.774,-3.71774e+11,reported,USA.NNAFANIL_T.FAB.USD.Q
+USA,2026-Q2,fa_total,net,361.073,-3.61073e+11,reported,USA.NNAFANIL_T.FAB.USD.Q
+USA,2026-Q3,fa_total,net,458.566,-4.58566e+11,reported,USA.NNAFANIL_T.FAB.USD.Q
 USA,2010-Q1,fdi,assets,-106.821,1.06821e+11,reported,USA.A_NFA_T.D_F.USD.Q
 USA,2010-Q2,fdi,assets,-79.264,7.9264e+10,reported,USA.A_NFA_T.D_F.USD.Q
 USA,2010-Q3,fdi,assets,-115.13,1.1513e+11,reported,USA.A_NFA_T.D_F.USD.Q
@@ -460,7 +466,8 @@ USA,2025-Q2,fdi,assets,-0.922,9.22e+08,reported,USA.A_NFA_T.D_F.USD.Q
 USA,2025-Q3,fdi,assets,-110.098,1.10098e+11,reported,USA.A_NFA_T.D_F.USD.Q
 USA,2025-Q4,fdi,assets,-134.295,1.34295e+11,reported,USA.A_NFA_T.D_F.USD.Q
 USA,2026-Q1,fdi,assets,-58.479,5.8479e+10,reported,USA.A_NFA_T.D_F.USD.Q
-USA,2026-Q2,fdi,assets,-153.528,1.53528e+11,reported,USA.A_NFA_T.D_F.USD.Q
+USA,2026-Q2,fdi,assets,-146.581,1.46581e+11,reported,USA.A_NFA_T.D_F.USD.Q
+USA,2026-Q3,fdi,assets,-101.246,1.01246e+11,reported,USA.A_NFA_T.D_F.USD.Q
 USA,2010-Q1,fdi,liabilities,45.268,4.5268e+10,reported,USA.L_NIL_T.D_F.USD.Q
 USA,2010-Q2,fdi,liabilities,37.74,3.774e+10,reported,USA.L_NIL_T.D_F.USD.Q
 USA,2010-Q3,fdi,liabilities,109.888,1.09888e+11,reported,USA.L_NIL_T.D_F.USD.Q
@@ -526,7 +533,8 @@ USA,2025-Q2,fdi,liabilities,105.998,1.05998e+11,reported,USA.L_NIL_T.D_F.USD.Q
 USA,2025-Q3,fdi,liabilities,101.452,1.01452e+11,reported,USA.L_NIL_T.D_F.USD.Q
 USA,2025-Q4,fdi,liabilities,55.815,5.5815e+10,reported,USA.L_NIL_T.D_F.USD.Q
 USA,2026-Q1,fdi,liabilities,60.212,6.0212e+10,reported,USA.L_NIL_T.D_F.USD.Q
-USA,2026-Q2,fdi,liabilities,191.397,1.91397e+11,reported,USA.L_NIL_T.D_F.USD.Q
+USA,2026-Q2,fdi,liabilities,151.35,1.5135e+11,reported,USA.L_NIL_T.D_F.USD.Q
+USA,2026-Q3,fdi,liabilities,206.168,2.06168e+11,reported,USA.L_NIL_T.D_F.USD.Q
 USA,2010-Q1,fdi,net,-61.553,6.1553e+10,reported,USA.NNAFANIL_T.D_F.USD.Q
 USA,2010-Q2,fdi,net,-41.524,4.1524e+10,reported,USA.NNAFANIL_T.D_F.USD.Q
 USA,2010-Q3,fdi,net,-5.242,5.242e+09,reported,USA.NNAFANIL_T.D_F.USD.Q
@@ -592,7 +600,8 @@ USA,2025-Q2,fdi,net,105.076,-1.05076e+11,reported,USA.NNAFANIL_T.D_F.USD.Q
 USA,2025-Q3,fdi,net,-8.646,8.646e+09,reported,USA.NNAFANIL_T.D_F.USD.Q
 USA,2025-Q4,fdi,net,-78.48,7.848e+10,reported,USA.NNAFANIL_T.D_F.USD.Q
 USA,2026-Q1,fdi,net,1.733,-1.733e+09,reported,USA.NNAFANIL_T.D_F.USD.Q
-USA,2026-Q2,fdi,net,37.869,-3.7869e+10,reported,USA.NNAFANIL_T.D_F.USD.Q
+USA,2026-Q2,fdi,net,4.769,-4.769e+09,reported,USA.NNAFANIL_T.D_F.USD.Q
+USA,2026-Q3,fdi,net,104.922,-1.04922e+11,reported,USA.NNAFANIL_T.D_F.USD.Q
 USA,2010-Q1,other_inv,assets,-76.668,7.6668e+10,reported,USA.A_NFA_T.O_F.USD.Q
 USA,2010-Q2,other_inv,assets,-93.79,9.379e+10,reported,USA.A_NFA_T.O_F.USD.Q
 USA,2010-Q3,other_inv,assets,-151.867,1.51867e+11,reported,USA.A_NFA_T.O_F.USD.Q
@@ -658,7 +667,8 @@ USA,2025-Q2,other_inv,assets,-154.006,1.54006e+11,reported,USA.A_NFA_T.O_F.USD.Q
 USA,2025-Q3,other_inv,assets,-297.576,2.97576e+11,reported,USA.A_NFA_T.O_F.USD.Q
 USA,2025-Q4,other_inv,assets,-106.734,1.06734e+11,reported,USA.A_NFA_T.O_F.USD.Q
 USA,2026-Q1,other_inv,assets,-304.695,3.04695e+11,reported,USA.A_NFA_T.O_F.USD.Q
-USA,2026-Q2,other_inv,assets,-340.633,3.40633e+11,reported,USA.A_NFA_T.O_F.USD.Q
+USA,2026-Q2,other_inv,assets,-348.95,3.4895e+11,reported,USA.A_NFA_T.O_F.USD.Q
+USA,2026-Q3,other_inv,assets,24.743,-2.4743e+10,reported,USA.A_NFA_T.O_F.USD.Q
 USA,2010-Q1,other_inv,liabilities,88.095,8.8095e+10,reported,USA.L_NIL_T.O_F.USD.Q
 USA,2010-Q2,other_inv,liabilities,18.408,1.8408e+10,reported,USA.L_NIL_T.O_F.USD.Q
 USA,2010-Q3,other_inv,liabilities,121.888,1.21888e+11,reported,USA.L_NIL_T.O_F.USD.Q
@@ -724,7 +734,8 @@ USA,2025-Q2,other_inv,liabilities,129.052,1.29052e+11,reported,USA.L_NIL_T.O_F.U
 USA,2025-Q3,other_inv,liabilities,230.28,2.3028e+11,reported,USA.L_NIL_T.O_F.USD.Q
 USA,2025-Q4,other_inv,liabilities,114.271,1.14271e+11,reported,USA.L_NIL_T.O_F.USD.Q
 USA,2026-Q1,other_inv,liabilities,427.114,4.27114e+11,reported,USA.L_NIL_T.O_F.USD.Q
-USA,2026-Q2,other_inv,liabilities,178.122,1.78122e+11,reported,USA.L_NIL_T.O_F.USD.Q
+USA,2026-Q2,other_inv,liabilities,174.56,1.7456e+11,reported,USA.L_NIL_T.O_F.USD.Q
+USA,2026-Q3,other_inv,liabilities,-18.694,-1.8694e+10,reported,USA.L_NIL_T.O_F.USD.Q
 USA,2010-Q1,other_inv,net,11.427,-1.1427e+10,reported,USA.NNAFANIL_T.O_F.USD.Q
 USA,2010-Q2,other_inv,net,-75.382,7.5382e+10,reported,USA.NNAFANIL_T.O_F.USD.Q
 USA,2010-Q3,other_inv,net,-29.979,2.9979e+10,reported,USA.NNAFANIL_T.O_F.USD.Q
@@ -790,7 +801,8 @@ USA,2025-Q2,other_inv,net,-24.954,2.4954e+10,reported,USA.NNAFANIL_T.O_F.USD.Q
 USA,2025-Q3,other_inv,net,-67.296,6.7296e+10,reported,USA.NNAFANIL_T.O_F.USD.Q
 USA,2025-Q4,other_inv,net,7.537,-7.537e+09,reported,USA.NNAFANIL_T.O_F.USD.Q
 USA,2026-Q1,other_inv,net,122.419,-1.22419e+11,reported,USA.NNAFANIL_T.O_F.USD.Q
-USA,2026-Q2,other_inv,net,-162.511,1.62511e+11,reported,USA.NNAFANIL_T.O_F.USD.Q
+USA,2026-Q2,other_inv,net,-174.39,1.7439e+11,reported,USA.NNAFANIL_T.O_F.USD.Q
+USA,2026-Q3,other_inv,net,6.049,-6.049e+09,reported,USA.NNAFANIL_T.O_F.USD.Q
 USA,2010-Q1,portfolio,assets,-78.773,7.8773e+10,reported,USA.A_NFA_T.P_F.USD.Q
 USA,2010-Q2,portfolio,assets,1.862,-1.862e+09,reported,USA.A_NFA_T.P_F.USD.Q
 USA,2010-Q3,portfolio,assets,-49.064,4.9064e+10,reported,USA.A_NFA_T.P_F.USD.Q
@@ -856,7 +868,8 @@ USA,2025-Q2,portfolio,assets,-50.03,5.003e+10,reported,USA.A_NFA_T.P_F.USD.Q
 USA,2025-Q3,portfolio,assets,-87.983,8.7983e+10,reported,USA.A_NFA_T.P_F.USD.Q
 USA,2025-Q4,portfolio,assets,-80.329,8.0329e+10,reported,USA.A_NFA_T.P_F.USD.Q
 USA,2026-Q1,portfolio,assets,-150.71,1.5071e+11,reported,USA.A_NFA_T.P_F.USD.Q
-USA,2026-Q2,portfolio,assets,-167.941,1.67941e+11,reported,USA.A_NFA_T.P_F.USD.Q
+USA,2026-Q2,portfolio,assets,-166.823,1.66823e+11,reported,USA.A_NFA_T.P_F.USD.Q
+USA,2026-Q3,portfolio,assets,-97.285,9.7285e+10,reported,USA.A_NFA_T.P_F.USD.Q
 USA,2010-Q1,portfolio,liabilities,187.309,1.87309e+11,reported,USA.L_NIL_T.P_F.USD.Q
 USA,2010-Q2,portfolio,liabilities,131.528,1.31528e+11,reported,USA.L_NIL_T.P_F.USD.Q
 USA,2010-Q3,portfolio,liabilities,328.881,3.28881e+11,reported,USA.L_NIL_T.P_F.USD.Q
@@ -922,7 +935,8 @@ USA,2025-Q2,portfolio,liabilities,436.656,4.36656e+11,reported,USA.L_NIL_T.P_F.U
 USA,2025-Q3,portfolio,liabilities,466.397,4.66397e+11,reported,USA.L_NIL_T.P_F.USD.Q
 USA,2025-Q4,portfolio,liabilities,423.026,4.23026e+11,reported,USA.L_NIL_T.P_F.USD.Q
 USA,2026-Q1,portfolio,liabilities,337.648,3.37648e+11,reported,USA.L_NIL_T.P_F.USD.Q
-USA,2026-Q2,portfolio,liabilities,613.447,6.13447e+11,reported,USA.L_NIL_T.P_F.USD.Q
+USA,2026-Q2,portfolio,liabilities,625.247,6.25247e+11,reported,USA.L_NIL_T.P_F.USD.Q
+USA,2026-Q3,portfolio,liabilities,482.971,4.82971e+11,reported,USA.L_NIL_T.P_F.USD.Q
 USA,2010-Q1,portfolio,net,108.536,-1.08536e+11,reported,USA.NNAFANIL_T.P_F.USD.Q
 USA,2010-Q2,portfolio,net,133.39,-1.3339e+11,reported,USA.NNAFANIL_T.P_F.USD.Q
 USA,2010-Q3,portfolio,net,279.817,-2.79817e+11,reported,USA.NNAFANIL_T.P_F.USD.Q
@@ -988,7 +1002,8 @@ USA,2025-Q2,portfolio,net,386.626,-3.86626e+11,reported,USA.NNAFANIL_T.P_F.USD.Q
 USA,2025-Q3,portfolio,net,378.414,-3.78414e+11,reported,USA.NNAFANIL_T.P_F.USD.Q
 USA,2025-Q4,portfolio,net,342.697,-3.42697e+11,reported,USA.NNAFANIL_T.P_F.USD.Q
 USA,2026-Q1,portfolio,net,186.938,-1.86938e+11,reported,USA.NNAFANIL_T.P_F.USD.Q
-USA,2026-Q2,portfolio,net,445.506,-4.45506e+11,reported,USA.NNAFANIL_T.P_F.USD.Q
+USA,2026-Q2,portfolio,net,458.424,-4.58424e+11,reported,USA.NNAFANIL_T.P_F.USD.Q
+USA,2026-Q3,portfolio,net,385.686,-3.85686e+11,reported,USA.NNAFANIL_T.P_F.USD.Q
 USA,2010-Q1,portfolio_debt,assets,-67.482,6.7482e+10,reported,USA.A_NFA_T.P_F3.USD.Q
 USA,2010-Q2,portfolio_debt,assets,24.121,-2.4121e+10,reported,USA.A_NFA_T.P_F3.USD.Q
 USA,2010-Q3,portfolio_debt,assets,-32.165,3.2165e+10,reported,USA.A_NFA_T.P_F3.USD.Q
@@ -1054,7 +1069,8 @@ USA,2025-Q2,portfolio_debt,assets,-11.123,1.1123e+10,reported,USA.A_NFA_T.P_F3.U
 USA,2025-Q3,portfolio_debt,assets,-13.052,1.3052e+10,reported,USA.A_NFA_T.P_F3.USD.Q
 USA,2025-Q4,portfolio_debt,assets,-99.929,9.9929e+10,reported,USA.A_NFA_T.P_F3.USD.Q
 USA,2026-Q1,portfolio_debt,assets,-132.387,1.32387e+11,reported,USA.A_NFA_T.P_F3.USD.Q
-USA,2026-Q2,portfolio_debt,assets,-110.052,1.10052e+11,reported,USA.A_NFA_T.P_F3.USD.Q
+USA,2026-Q2,portfolio_debt,assets,-109.329,1.09329e+11,reported,USA.A_NFA_T.P_F3.USD.Q
+USA,2026-Q3,portfolio_debt,assets,-71.084,7.1084e+10,reported,USA.A_NFA_T.P_F3.USD.Q
 USA,2010-Q1,portfolio_debt,liabilities,122.144,1.22144e+11,reported,USA.L_NIL_T.P_F3.USD.Q
 USA,2010-Q2,portfolio_debt,liabilities,96.958,9.6958e+10,reported,USA.L_NIL_T.P_F3.USD.Q
 USA,2010-Q3,portfolio_debt,liabilities,288.165,2.88165e+11,reported,USA.L_NIL_T.P_F3.USD.Q
@@ -1120,7 +1136,8 @@ USA,2025-Q2,portfolio_debt,liabilities,174.104,1.74104e+11,reported,USA.L_NIL_T.
 USA,2025-Q3,portfolio_debt,liabilities,268.932,2.68932e+11,reported,USA.L_NIL_T.P_F3.USD.Q
 USA,2025-Q4,portfolio_debt,liabilities,149.085,1.49085e+11,reported,USA.L_NIL_T.P_F3.USD.Q
 USA,2026-Q1,portfolio_debt,liabilities,314.372,3.14372e+11,reported,USA.L_NIL_T.P_F3.USD.Q
-USA,2026-Q2,portfolio_debt,liabilities,187.845,1.87845e+11,reported,USA.L_NIL_T.P_F3.USD.Q
+USA,2026-Q2,portfolio_debt,liabilities,198.156,1.98156e+11,reported,USA.L_NIL_T.P_F3.USD.Q
+USA,2026-Q3,portfolio_debt,liabilities,262.547,2.62547e+11,reported,USA.L_NIL_T.P_F3.USD.Q
 USA,2010-Q1,portfolio_equity,assets,-11.291,1.1291e+10,reported,USA.A_NFA_T.P_F5.USD.Q
 USA,2010-Q2,portfolio_equity,assets,-22.259,2.2259e+10,reported,USA.A_NFA_T.P_F5.USD.Q
 USA,2010-Q3,portfolio_equity,assets,-16.899,1.6899e+10,reported,USA.A_NFA_T.P_F5.USD.Q
@@ -1186,7 +1203,8 @@ USA,2025-Q2,portfolio_equity,assets,-38.907,3.8907e+10,reported,USA.A_NFA_T.P_F5
 USA,2025-Q3,portfolio_equity,assets,-74.931,7.4931e+10,reported,USA.A_NFA_T.P_F5.USD.Q
 USA,2025-Q4,portfolio_equity,assets,19.6,-1.96e+10,reported,USA.A_NFA_T.P_F5.USD.Q
 USA,2026-Q1,portfolio_equity,assets,-18.323,1.8323e+10,reported,USA.A_NFA_T.P_F5.USD.Q
-USA,2026-Q2,portfolio_equity,assets,-57.889,5.7889e+10,reported,USA.A_NFA_T.P_F5.USD.Q
+USA,2026-Q2,portfolio_equity,assets,-57.494,5.7494e+10,reported,USA.A_NFA_T.P_F5.USD.Q
+USA,2026-Q3,portfolio_equity,assets,-26.201,2.6201e+10,reported,USA.A_NFA_T.P_F5.USD.Q
 USA,2010-Q1,portfolio_equity,liabilities,65.165,6.5165e+10,reported,USA.L_NIL_T.P_F5.USD.Q
 USA,2010-Q2,portfolio_equity,liabilities,34.57,3.457e+10,reported,USA.L_NIL_T.P_F5.USD.Q
 USA,2010-Q3,portfolio_equity,liabilities,40.716,4.0716e+10,reported,USA.L_NIL_T.P_F5.USD.Q
@@ -1252,7 +1270,8 @@ USA,2025-Q2,portfolio_equity,liabilities,262.552,2.62552e+11,reported,USA.L_NIL_
 USA,2025-Q3,portfolio_equity,liabilities,197.465,1.97465e+11,reported,USA.L_NIL_T.P_F5.USD.Q
 USA,2025-Q4,portfolio_equity,liabilities,273.941,2.73941e+11,reported,USA.L_NIL_T.P_F5.USD.Q
 USA,2026-Q1,portfolio_equity,liabilities,23.276,2.3276e+10,reported,USA.L_NIL_T.P_F5.USD.Q
-USA,2026-Q2,portfolio_equity,liabilities,425.602,4.25602e+11,reported,USA.L_NIL_T.P_F5.USD.Q
+USA,2026-Q2,portfolio_equity,liabilities,427.091,4.27091e+11,reported,USA.L_NIL_T.P_F5.USD.Q
+USA,2026-Q3,portfolio_equity,liabilities,220.424,2.20424e+11,reported,USA.L_NIL_T.P_F5.USD.Q
 USA,2010-Q1,reserves,net,-0.773,7.73e+08,reported,USA.A_T.R_F.USD.Q
 USA,2010-Q2,reserves,net,-0.165,1.65e+08,reported,USA.A_T.R_F.USD.Q
 USA,2010-Q3,reserves,net,-1.096,1.096e+09,reported,USA.A_T.R_F.USD.Q
@@ -1319,6 +1338,7 @@ USA,2025-Q3,reserves,net,-1.506,1.506e+09,reported,USA.A_T.R_F.USD.Q
 USA,2025-Q4,reserves,net,-3.92,3.92e+09,reported,USA.A_T.R_F.USD.Q
 USA,2026-Q1,reserves,net,-0.599,5.99e+08,reported,USA.A_T.R_F.USD.Q
 USA,2026-Q2,reserves,net,-3.229,3.229e+09,reported,USA.A_T.R_F.USD.Q
+USA,2026-Q3,reserves,net,-1.492,1.492e+09,reported,USA.A_T.R_F.USD.Q
 USA,2010-Q1,reserves_related,net,0.771134,7.71134e+08,reported,USA.NNAFANIL_T.RUE.USD.Q
 USA,2010-Q2,reserves_related,net,0.154836,1.54836e+08,reported,USA.NNAFANIL_T.RUE.USD.Q
 USA,2010-Q3,reserves_related,net,1.09226,1.09226e+09,reported,USA.NNAFANIL_T.RUE.USD.Q
@@ -1385,3 +1405,4 @@ USA,2025-Q3,reserves_related,net,1.55351,1.55351e+09,reported,USA.NNAFANIL_T.RUE
 USA,2025-Q4,reserves_related,net,3.96683,3.96683e+09,reported,USA.NNAFANIL_T.RUE.USD.Q
 USA,2026-Q1,reserves_related,net,0.653061,6.53061e+08,reported,USA.NNAFANIL_T.RUE.USD.Q
 USA,2026-Q2,reserves_related,net,3.1795,3.1795e+09,reported,USA.NNAFANIL_T.RUE.USD.Q
+USA,2026-Q3,reserves_related,net,1.4354,1.4354e+09,reported,USA.NNAFANIL_T.RUE.USD.Q
